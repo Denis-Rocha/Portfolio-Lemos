@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- MENU FIXO -->
+    <header>
+        <h1>Denis Lemos</h1>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="mostrarSecao('inicio')">Início</a></li>
+                <li><a href="#" onclick="mostrarSecao('formacao')">Formação</a></li>
+                <li><a href="#" onclick="mostrarSecao('portfolio')">Portfólio</a></li>
+                <li><a href="#" onclick="mostrarSecao('contato')">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TELA INICIAL -->
+    <section id="inicio" class="ativo">
+        <div class="inicio-container">
+            <div class="foto">
+                <img src="minhafoto.jpg" alt="Minha Foto">
+            </div>
+            <div class="sobre-texto">
+                <h2>Olá, eu sou Denis</h2>
+                <p>Sou apaixonado por tecnologia e desenvolvimento de software. Nos meus momentos livres gosto de jogar, assistir séries e aprender coisas novas sobre programação e inovação.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO FORMAÇÃO -->
+    <section id="formacao" class="oculto">
+        <h2>Formação e Idiomas</h2>
+        <ul>
+            <li><strong>Ensino Médio Técnico:</strong> Programação de Jogos Digitais – Etec Professor Basilides de Godoy (Concluído)</li>
+            <li><strong>O que aprendi:</strong> Criação de jogos 2D e 3D, programação em C# no Unity, design de níveis, animação, mecânicas de jogo, interface de usuário (UI), lógica de programação e organização de projetos.</li>
+            <br>
+            <li><strong>Bacharelado:</strong> Engenharia de Software – Centro Universitário Internacional (em andamento)</li>
+            <li><strong>O que venho aprendendo:</strong> Desenvolvimento de sistemas, algoritmos e estruturas de dados, engenharia de requisitos, banco de dados (SQL), arquitetura de software, programação orientada a objetos, versionamento com Git/GitHub e boas práticas de desenvolvimento.</li>
+            <br>
+            <li><strong>Idiomas:</strong> Português (nativo), Espanhol (avançado)</li>
+        </ul>
+    </section>
+
+    <!-- SEÇÃO PORTFÓLIO -->
+    <section id="portfolio" class="oculto">
+        <h2>Portfólio</h2>
+        <p>Aqui estão alguns links para meus trabalhos e projetos:</p>
+        
+        <a href="https://github.com/Denis-Rocha" target="_blank">
+            <img src="imagens/git.png" alt="GitHub" class="icon">
+        </a>
+        <a href="https://www.linkedin.com/in/denis-lemos/" target="_blank">
+            <img src="imagens/linkedin.png" alt="LinkedIn" class="icon">
+        </a>
+
+        <br><br>
+        <h3>Projeto de Conclusão de Curso (2024)</h3>
+        <p><strong>Chase Fugitive</strong> – Jogo desenvolvido em Unity, no qual o jogador assume o papel de um segurança tentando capturar um fugitivo dentro de um museu. O jogo possui três fases com diferentes desafios e ambientes, aplicando conceitos de inteligência artificial para movimentação do inimigo e sistema de coleta de itens. Desenvolvido com C# e Unity, focando em jogabilidade fluida e imersiva.</p>
+
+        <a href="https://github.com/Denis-Rocha/CHASE-FUGITIVE" target="_blank">Ver projeto no GitHub</a>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="oculto">
+        <h2>Contato</h2>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2025 Portfólio de Denis Rocha Lemos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="port.js"></script>
+</body>
+</html>
